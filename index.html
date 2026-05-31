@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VIP Fun Page</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background: linear-gradient(135deg,#0f172a,#1e293b,#334155);
+    color:white;
+}
+
+.container{
+    text-align:center;
+    background:rgba(255,255,255,0.08);
+    padding:40px;
+    border-radius:25px;
+    backdrop-filter: blur(10px);
+    box-shadow:0 0 30px rgba(0,0,0,.4);
+    max-width:500px;
+    width:90%;
+}
+
+h1{
+    margin-bottom:20px;
+}
+
+button{
+    border:none;
+    padding:12px 25px;
+    margin:10px;
+    border-radius:12px;
+    cursor:pointer;
+    font-size:16px;
+    transition:.3s;
+}
+
+.btn-main{
+    background:#38bdf8;
+    color:white;
+}
+
+.btn-main:hover{
+    transform:scale(1.08);
+}
+
+.yes{
+    background:#22c55e;
+    color:white;
+}
+
+.no{
+    background:#ef4444;
+    color:white;
+}
+
+#section2{
+    display:none;
+    margin-top:20px;
+}
+
+#result{
+    margin-top:20px;
+    font-size:24px;
+    font-weight:bold;
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+
+    <h1>😎 এইখানে চাপ দে 😎</h1>
+
+    <button class="btn-main" onclick="showContent()">
+        চাপ দে
+    </button>
+
+    <div id="section2">
+        <h2>কিরে হাবিব, কেমন আছোস? 😆</h2>
+
+        <p style="margin-top:20px;font-size:20px;">
+            রাগ করলা?
+        </p>
+
+        <button class="yes" onclick="answerYes()">হ্যা</button>
+        <button class="no" onclick="answerNo()">না</button>
+
+        <div id="result"></div>
+    </div>
+
+</div>
+
+<script>
+function showContent(){
+    document.getElementById("section2").style.display="block";
+}
+
+function answerYes(){
+    document.getElementById("result").innerHTML="আচ্ছা 🙂";
+}
+
+function answerNo(){
+    document.getElementById("result").innerHTML="গুয়া দে 🙂";
+}
+</script>
+
+</body>
+  </html>
